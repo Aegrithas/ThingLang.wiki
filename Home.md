@@ -28,6 +28,7 @@ Here are the topics I'll cover:
    * Functions
    * Symbols
    * Objects
+   * Arrays
    * Strings
    * Numbers
    * Bools
